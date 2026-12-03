@@ -11,7 +11,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Requires Python 3.10+ and a display (it opens an 800×500 window).
+Requires a Python 3 install with pygame, and a display (it opens an 800×500 window).
 
 ## How to play
 
