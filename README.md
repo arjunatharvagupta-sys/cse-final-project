@@ -19,7 +19,7 @@ Requires Python 3.10+ and a display (it opens an 800×500 window).
 |---|---|
 | ↑ ↓ ← → | Steer the snake |
 
-Eat the fruit to grow and score **200 points** per fruit. You have **60 seconds** per round — when the timer runs out, the round ends and your score is compared against the high score in `score.txt`. Running into the wall or into yourself ends the round early.
+Eat the fruit to grow and score **100 points** each, and the snake speeds up as it grows. You have **60 seconds** per round. Survive to the buzzer and you get a **200-point** completion bonus before your score is compared against the high score in `score.txt`. Running into the wall or into yourself ends the round early, with no bonus.
 
 The HUD shows the current high score and your score, plus a countdown.
 
